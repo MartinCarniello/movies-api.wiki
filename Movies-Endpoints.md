@@ -133,7 +133,7 @@ _**body:** {title: Pulp Fiction, release_year: 1995 }_
 
 Example: _v1/movies/1_
 
-_**body:** {title: Pulp Fiction 2, release_year: 1995 }_
+_**body:** {id: 6, title: Pulp Fiction 2 }_
 
 **Response:**
 `{`
